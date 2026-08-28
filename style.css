@@ -546,6 +546,7 @@ html, body {
   font-weight: 800;
   letter-spacing: -0.3px;
   background: linear-gradient(100deg, #ffffff 40%, #c4d7ff 100%);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
